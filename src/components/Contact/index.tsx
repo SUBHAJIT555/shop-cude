@@ -154,7 +154,7 @@ const Contact = () => {
                       {...register("firstName")}
                       id="firstName"
                       placeholder="Jhon"
-                      className={`rounded-md border ${errors.firstName ? "border-red" : "border-gray-3"
+                      className={`rounded-xl shadow-md shadow-blue-100 border ${errors.firstName ? "border-red" : "border-gray-3"
                         } bg-gray-1 placeholder:text-dark-5 w-full py-2.5 px-5 outline-none duration-200 focus:border-transparent focus:shadow-input focus:ring-2 focus-ring-primary`}
                     />
                     {errors.firstName && (
@@ -172,7 +172,7 @@ const Contact = () => {
                       {...register("lastName")}
                       id="lastName"
                       placeholder="Deo"
-                      className={`rounded-md border ${errors.lastName ? "border-red" : "border-gray-3"
+                      className={`rounded-xl shadow-md shadow-blue-100 border ${errors.lastName ? "border-red" : "border-gray-3"
                         } bg-gray-1 placeholder:text-dark-5 w-full py-2.5 px-5 outline-none duration-200 focus:border-transparent focus:shadow-input focus:ring-2 focus-ring-primary`}
                     />
                     {errors.lastName && (
@@ -191,7 +191,7 @@ const Contact = () => {
                     {...register("email")}
                     id="email"
                     placeholder="Enter your email"
-                    className={`rounded-md border ${errors.email ? "border-red" : "border-gray-3"
+                    className={`rounded-xl shadow-md shadow-blue-100 border ${errors.email ? "border-red" : "border-gray-3"
                       } bg-gray-1 placeholder:text-dark-5 w-full py-2.5 px-5 outline-none duration-200 focus:border-transparent focus:shadow-input focus:ring-2 focus-ring-primary`}
                   />
                   {errors.email && (
@@ -210,7 +210,7 @@ const Contact = () => {
                       {...register("subject")}
                       id="subject"
                       placeholder="Type your subject"
-                      className="rounded-md border border-gray-3 bg-gray-1 placeholder:text-dark-5 w-full py-2.5 px-5 outline-none duration-200 focus:border-transparent focus:shadow-input focus:ring-2 focus-ring-primary"
+                      className="rounded-xl shadow-md shadow-blue-100 border border-gray-3 bg-gray-1 placeholder:text-dark-5 w-full py-2.5 px-5 outline-none duration-200 focus:border-transparent focus:shadow-input focus:ring-2 focus-ring-primary"
                     />
                   </div>
 
@@ -224,7 +224,7 @@ const Contact = () => {
                       {...register("phone")}
                       id="phone"
                       placeholder="Enter your phone"
-                      className="rounded-md border border-gray-3 bg-gray-1 placeholder:text-dark-5 w-full py-2.5 px-5 outline-none duration-200 focus:border-transparent focus:shadow-input focus:ring-2 focus-ring-primary"
+                      className="rounded-xl shadow-md shadow-blue-100 border border-gray-3 bg-gray-1 placeholder:text-dark-5 w-full py-2.5 px-5 outline-none duration-200 focus:border-transparent focus:shadow-input focus:ring-2 focus-ring-primary"
                     />
                   </div>
                 </div>
@@ -239,7 +239,7 @@ const Contact = () => {
                     id="message"
                     rows={5}
                     placeholder="Type your message"
-                    className="rounded-md border border-gray-3 bg-gray-1 placeholder:text-dark-5 w-full p-5 outline-none duration-200 focus:border-transparent focus:shadow-input focus:ring-2 focus:ring-blue/20"
+                    className="rounded-xl shadow-md shadow-blue-100 border border-gray-3 bg-gray-1 placeholder:text-dark-5 w-full p-5 outline-none duration-200 focus:border-transparent focus:shadow-input focus:ring-2 focus:ring-blue/20"
                   ></textarea>
                 </div>
 
@@ -253,7 +253,8 @@ const Contact = () => {
                 <button
                   type="submit"
                   disabled={submitting}
-                  className="inline-flex font-medium text-white bg-blue py-3 px-7 rounded-md ease-out duration-200 hover:bg-blue-dark disabled:opacity-60 disabled:cursor-not-allowed"
+                  className="inline-flex font-medium text-white bg-gradient-to-t from-blue-600 to-blue-400 py-3 px-7 rounded-xl ease-out duration-200 hover:from-blue-700 hover:to-blue-500 disabled:opacity-60 disabled:cursor-not-allowed active:scale-[0.95]"
+             
                 >
                   {submitting ? "Sending..." : "Send Message"}
                 </button>
