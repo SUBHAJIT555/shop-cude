@@ -7,6 +7,7 @@ import { zodResolver } from "@hookform/resolvers/zod";
 import { contactSchema, type ContactFormData } from "@/lib/schemas";
 
 const Contact = () => {
+  const { brand } = siteConfig;
   const [submitting, setSubmitting] = useState(false);
   const [success, setSuccess] = useState(false);
   const [error, setError] = useState<string | null>(null);
@@ -80,6 +81,7 @@ const Contact = () => {
                       viewBox="0 0 22 22"
                       fill="none"
                       xmlns="http://www.w3.org/2000/svg"
+                      aria-hidden
                     >
                       <path
                         fillRule="evenodd"
@@ -88,7 +90,9 @@ const Contact = () => {
                         fill="#3C50E0"
                       />
                     </svg>
-                    Name: James Septimus
+                    <a href={`mailto:${brand.email.general}`} className="text-blue hover:underline">
+                      {brand.email.general}
+                    </a>
                   </p>
 
                   <p className="flex items-center gap-4">
@@ -116,7 +120,7 @@ const Contact = () => {
                         fill="#3C50E0"
                       />
                     </svg>
-                    Phone: {siteConfig.brand.phone}
+                    Phone: {brand.phone}
                   </p>
 
                   <p className="flex gap-4">
@@ -135,7 +139,7 @@ const Contact = () => {
                         fill="#3C50E0"
                       />
                     </svg>
-                    Address: {siteConfig.brand.address.full}
+                    Address: {brand.address.full}
                   </p>
                 </div>
               </div>

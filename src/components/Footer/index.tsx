@@ -14,11 +14,11 @@ const Footer = () => {
           <div className="max-w-[330px] w-full">
             <div className="mb-7.5">
               <Image
-                src="/images/logo/logo.svg"
+                src="/images/logo/logo.png"
                 alt="Shop Cube"
-                width={219}
-                height={36}
-                className="mb-4"
+                width={162}
+                height={79}
+                className="mb-4 h-10 w-auto"
               />
 
             </div>
@@ -206,7 +206,34 @@ const Footer = () => {
                 {siteConfig.brand.address.city}, {siteConfig.brand.address.state} {siteConfig.brand.address.zip}
               </p>
 
-              <div className="flex items-center gap-3 lg:justify-end">
+              <div className="flex items-start gap-3 lg:justify-end">
+                <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-blue/10">
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="20"
+                    height="20"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    strokeWidth="2"
+                    strokeLinecap="round"
+                    strokeLinejoin="round"
+                    className="text-blue"
+                    aria-hidden
+                  >
+                    <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+                    <path d="m22 6-10 7L2 6" />
+                  </svg>
+                </span>
+                <a
+                  href={`mailto:${siteConfig.brand.email.general}`}
+                  className="text-dark hover:text-blue"
+                >
+                  {siteConfig.brand.email.general}
+                </a>
+              </div>
+
+              <div className="flex items-start gap-3 lg:justify-end">
                 <span className="flex-shrink-0 w-10 h-10 rounded-full bg-blue/10 flex items-center justify-center">
                   <svg
                     xmlns="http://www.w3.org/2000/svg"

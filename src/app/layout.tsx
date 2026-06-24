@@ -4,8 +4,13 @@ import { GeistSans } from "geist/font/sans";
 import "./css/style.css";
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://shop-cube.com"),
   title: "Shop Cube",
   description: "Shop Cube — online shopping for electronics, books, stationery, and garments.",
+  icons: {
+    icon: [{ url: "/favicon.ico", sizes: "any" }, { url: "/images/logo/icon.png", type: "image/png" }],
+    apple: "/images/logo/icon.png",
+  },
 };
 
 export default function RootLayout({

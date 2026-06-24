@@ -135,7 +135,7 @@ const FAQs = () => {
                     Contact Us
                   </a>
                   <a
-                    href={`mailto:${siteConfig.brand.email.support}`}
+                    href={`mailto:${siteConfig.brand.email.general}`}
                     className="inline-flex items-center justify-center font-medium text-blue border border-blue py-2.5 px-6 rounded-md ease-out duration-200 hover:bg-blue hover:text-white"
                   >
                     Email Support

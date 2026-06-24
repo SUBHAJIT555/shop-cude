@@ -4,9 +4,9 @@ export const siteConfig = {
     domain: "shop-cube.com",
     url: "https://shop-cube.com",
     email: {
-      support: "support@shop-cube.com",
-      privacy: "privacy@shop-cube.com",
-      legal: "legal@shop-cube.com",
+      support: "info@shop-cube.com",
+      privacy: "info@shop-cube.com",
+      legal: "info@shop-cube.com",
       general: "info@shop-cube.com",
     },
     phone: "+964 742 44 763",
